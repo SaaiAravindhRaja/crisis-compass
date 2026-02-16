@@ -133,8 +133,14 @@ def greedy_allocation(incidents, resources, predictions):
             allocations.append(incident_allocation)
             incidents_served += 1
 
-    # Calculate metrics
-    avg_response_time = total_response_time / max(incidents_served, 1)
+    # Calculate metrics - use max response time per incident (since all resources must arrive)
+    incident_response_times = []
+    for allocation in allocations:
+        if allocation['resources']:
+            max_time = max(r['response_time_minutes'] for r in allocation['resources'])
+            incident_response_times.append(max_time)
+
+    avg_response_time = sum(incident_response_times) / max(len(incident_response_times), 1) if incident_response_times else 0
 
     # Calculate unmet needs
     unmet_needs = []
