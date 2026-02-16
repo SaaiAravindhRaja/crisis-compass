@@ -35,6 +35,9 @@ export interface Prediction {
     rescue_teams: number;
     medical_kits: number;
   };
+  feature_importances?: {
+    [key: string]: number;
+  };
   model_metrics?: any;
 }
 

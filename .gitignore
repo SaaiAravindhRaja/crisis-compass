@@ -27,3 +27,8 @@ frontend/dist/
 *.egg-info/
 dist/
 build/
+
+# Claude
+.claude/
+CLAUDE.md
+CLAUDE_BUILD_SPEC.md

@@ -31,12 +31,19 @@ export default function DisasterMap({
 
     const map = L.map(mapContainerRef.current).setView([20.5937, 78.9629], 5);
 
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '© OpenStreetMap contributors',
-      maxZoom: 18,
+    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/">CARTO</a>',
+      maxZoom: 19,
+      subdomains: 'abcd',
     }).addTo(map);
 
     mapRef.current = map;
+
+    // Fix Leaflet container size detection
+    setTimeout(() => {
+      map.invalidateSize();
+      map.setView([20.5937, 78.9629], 5);
+    }, 200);
 
     return () => {
       map.remove();
@@ -56,10 +63,10 @@ export default function DisasterMap({
 
     // Severity colors
     const severityColors: { [key: string]: string } = {
-      critical: '#DC2626',
-      high: '#F59E0B',
-      medium: '#F59E0B',
-      low: '#0D9488',
+      critical: '#e5484d',
+      high: '#f0a500',
+      medium: '#8b929e',
+      low: '#46a758',
     };
 
     // Disaster type icons
@@ -146,7 +153,7 @@ export default function DisasterMap({
       const markerIcon = L.divIcon({
         className: 'resource-marker',
         html: `
-          <div style="background-color: #0D9488; border: 2px solid white; border-radius: 4px; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; font-size: 14px; box-shadow: 0 2px 6px rgba(0,0,0,0.2);">
+          <div style="background-color: #1a1e27; border: 2px solid #46a758; border-radius: 4px; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; font-size: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.5);">
             ${icon}
           </div>
         `,
@@ -173,7 +180,7 @@ export default function DisasterMap({
     });
   }, [resources]);
 
-  // Render allocation routes
+  // Render allocation routes with priority-based colors
   useEffect(() => {
     if (!mapRef.current) return;
 
@@ -183,8 +190,27 @@ export default function DisasterMap({
     routesRef.current.forEach((route) => route.remove());
     routesRef.current = [];
 
+    // Severity-based route colors (priority visualization)
+    const routeColors: { [key: string]: string } = {
+      critical: '#e5484d',
+      high: '#f0a500',
+      medium: '#8b929e',
+      low: '#46a758',
+    };
+
     allocations.forEach((allocation) => {
       const { from_location, to_location } = allocation;
+
+      // Find incident at destination to get severity
+      const incident = incidents.find(
+        (inc) =>
+          inc.location.lat === to_location.lat &&
+          inc.location.lng === to_location.lng
+      );
+
+      const severity = incident?.severity || 'medium';
+      const routeColor = routeColors[severity];
+      const routeWeight = severity === 'critical' ? 4 : 3; // Thicker lines for critical
 
       const polyline = L.polyline(
         [
@@ -192,10 +218,10 @@ export default function DisasterMap({
           [to_location.lat, to_location.lng],
         ],
         {
-          color: '#DC2626',
-          weight: 3,
-          opacity: 0.8,
-          dashArray: '10, 5',
+          color: routeColor,
+          weight: routeWeight,
+          opacity: severity === 'critical' ? 0.9 : 0.7,
+          dashArray: severity === 'critical' ? '5, 5' : '10, 5',
         }
       ).addTo(map);
 
@@ -203,8 +229,8 @@ export default function DisasterMap({
       const endMarker = L.circleMarker(
         [to_location.lat, to_location.lng],
         {
-          radius: 5,
-          fillColor: '#DC2626',
+          radius: severity === 'critical' ? 6 : 5,
+          fillColor: routeColor,
           color: '#FFFFFF',
           weight: 2,
           fillOpacity: 1,
@@ -214,13 +240,13 @@ export default function DisasterMap({
       routesRef.current.push(polyline);
       routesRef.current.push(endMarker as any);
     });
-  }, [allocations]);
+  }, [allocations, incidents]);
 
   return (
     <div
       ref={mapContainerRef}
-      className="w-full h-full rounded-md overflow-hidden border border-[#475569]"
-      style={{ minHeight: '600px' }}
+      className="w-full h-full rounded-lg overflow-hidden"
+      style={{ minHeight: '600px', border: '1px solid var(--border)' }}
     />
   );
 }
