@@ -40,12 +40,15 @@ export default function DisasterMap({
     mapRef.current = map;
 
     // Fix Leaflet container size detection
-    setTimeout(() => {
-      map.invalidateSize();
-      map.setView([20.5937, 78.9629], 5);
+    const timer = setTimeout(() => {
+      if (mapRef.current) {
+        mapRef.current.invalidateSize();
+        mapRef.current.setView([20.5937, 78.9629], 5);
+      }
     }, 200);
 
     return () => {
+      clearTimeout(timer);
       map.remove();
       mapRef.current = null;
     };
