@@ -193,32 +193,26 @@ export default function DisasterMap({
         ],
         {
           color: '#DC2626',
-          weight: 2,
-          opacity: 0.7,
-          dashArray: '5, 10',
+          weight: 3,
+          opacity: 0.8,
+          dashArray: '10, 5',
         }
       ).addTo(map);
 
-      // Add arrow decoration
-      const decorator = L.polylineDecorator(polyline, {
-        patterns: [
-          {
-            offset: '50%',
-            repeat: 0,
-            symbol: L.Symbol.arrowHead({
-              pixelSize: 10,
-              polygon: false,
-              pathOptions: { stroke: true, color: '#DC2626', weight: 2 },
-            }),
-          },
-        ],
-      });
-
-      if (typeof (decorator as any).addTo === 'function') {
-        (decorator as any).addTo(map);
-      }
+      // Add a simple marker at the end point to indicate direction
+      const endMarker = L.circleMarker(
+        [to_location.lat, to_location.lng],
+        {
+          radius: 5,
+          fillColor: '#DC2626',
+          color: '#FFFFFF',
+          weight: 2,
+          fillOpacity: 1,
+        }
+      ).addTo(map);
 
       routesRef.current.push(polyline);
+      routesRef.current.push(endMarker as any);
     });
   }, [allocations]);
 
