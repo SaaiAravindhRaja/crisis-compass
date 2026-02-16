@@ -69,9 +69,18 @@ class DemandPredictor:
             predictions[resource_name] = max(1, int(round(pred)))
             confidences[resource_name] = round(confidence, 2)
 
+        # Get feature importances (from first model as example)
+        first_model = list(self.models.values())[0]
+        feature_importances = {}
+        for i, col in enumerate(self.feature_columns):
+            importance = first_model.feature_importances_[i]
+            if importance > 0.05:  # Only show important features (>5%)
+                feature_importances[col] = round(importance * 100, 1)
+
         return {
             'predictions': predictions,
             'confidence': confidences,
+            'feature_importances': feature_importances,
             'model_metrics': self.metrics
         }
 
