@@ -1,0 +1,766 @@
+{
+  "incidents": [
+    {
+      "id": "INC-001",
+      "type": "flood",
+      "severity": "critical",
+      "location": {"lat": 19.0760, "lng": 72.8777, "name": "Dadar, Mumbai"},
+      "affected_population": 45000,
+      "building_damage_percent": 65,
+      "area_km2": 8.5,
+      "timestamp": "2026-02-16T12:30:00Z",
+      "description": "Severe flooding after dam overflow, 45k residents affected in low-lying areas"
+    },
+    {
+      "id": "INC-002",
+      "type": "earthquake",
+      "severity": "critical",
+      "location": {"lat": 28.6139, "lng": 77.2090, "name": "Connaught Place, Delhi"},
+      "affected_population": 28000,
+      "building_damage_percent": 85,
+      "area_km2": 4.2,
+      "timestamp": "2026-02-16T11:45:00Z",
+      "description": "6.8 magnitude earthquake, multiple building collapses in commercial district"
+    },
+    {
+      "id": "INC-003",
+      "type": "fire",
+      "severity": "high",
+      "location": {"lat": 13.0827, "lng": 80.2707, "name": "T Nagar, Chennai"},
+      "affected_population": 3200,
+      "building_damage_percent": 90,
+      "area_km2": 0.8,
+      "timestamp": "2026-02-16T13:15:00Z",
+      "description": "Major textile market fire, rapid spread due to stored materials"
+    },
+    {
+      "id": "INC-004",
+      "type": "cyclone",
+      "severity": "critical",
+      "location": {"lat": 22.5726, "lng": 88.3639, "name": "Howrah, Kolkata"},
+      "affected_population": 92000,
+      "building_damage_percent": 75,
+      "area_km2": 15.3,
+      "timestamp": "2026-02-16T10:00:00Z",
+      "description": "Category 4 cyclone landfall, widespread destruction across coastal areas"
+    },
+    {
+      "id": "INC-005",
+      "type": "flood",
+      "severity": "high",
+      "location": {"lat": 12.9716, "lng": 77.5946, "name": "Whitefield, Bangalore"},
+      "affected_population": 18000,
+      "building_damage_percent": 45,
+      "area_km2": 6.2,
+      "timestamp": "2026-02-16T14:00:00Z",
+      "description": "Flash flood from overflowing lake, IT corridor severely impacted"
+    },
+    {
+      "id": "INC-006",
+      "type": "fire",
+      "severity": "medium",
+      "location": {"lat": 19.1176, "lng": 72.9060, "name": "Andheri, Mumbai"},
+      "affected_population": 1200,
+      "building_damage_percent": 70,
+      "area_km2": 0.4,
+      "timestamp": "2026-02-16T15:20:00Z",
+      "description": "Residential building fire, 4 floors affected"
+    },
+    {
+      "id": "INC-007",
+      "type": "earthquake",
+      "severity": "medium",
+      "location": {"lat": 28.5355, "lng": 77.3910, "name": "Noida, Delhi NCR"},
+      "affected_population": 8500,
+      "building_damage_percent": 35,
+      "area_km2": 3.1,
+      "timestamp": "2026-02-16T11:50:00Z",
+      "description": "5.2 magnitude aftershock, structural damage to older buildings"
+    },
+    {
+      "id": "INC-008",
+      "type": "flood",
+      "severity": "medium",
+      "location": {"lat": 13.0569, "lng": 80.2425, "name": "Adyar, Chennai"},
+      "affected_population": 12000,
+      "building_damage_percent": 40,
+      "area_km2": 5.0,
+      "timestamp": "2026-02-16T13:45:00Z",
+      "description": "River overflow due to heavy rainfall, residential areas submerged"
+    },
+    {
+      "id": "INC-009",
+      "type": "fire",
+      "severity": "low",
+      "location": {"lat": 22.5448, "lng": 88.3426, "name": "Park Street, Kolkata"},
+      "affected_population": 450,
+      "building_damage_percent": 50,
+      "area_km2": 0.2,
+      "timestamp": "2026-02-16T16:10:00Z",
+      "description": "Restaurant kitchen fire, contained to single floor"
+    },
+    {
+      "id": "INC-010",
+      "type": "cyclone",
+      "severity": "high",
+      "location": {"lat": 12.9141, "lng": 74.8560, "name": "Mangalore Coastal"},
+      "affected_population": 55000,
+      "building_damage_percent": 68,
+      "area_km2": 12.0,
+      "timestamp": "2026-02-16T09:30:00Z",
+      "description": "Category 3 cyclone, severe coastal erosion and flooding"
+    },
+    {
+      "id": "INC-011",
+      "type": "flood",
+      "severity": "medium",
+      "location": {"lat": 19.2183, "lng": 72.9781, "name": "Thane, Mumbai"},
+      "affected_population": 22000,
+      "building_damage_percent": 50,
+      "area_km2": 7.5,
+      "timestamp": "2026-02-16T12:00:00Z",
+      "description": "Urban flooding due to drainage system failure"
+    },
+    {
+      "id": "INC-012",
+      "type": "earthquake",
+      "severity": "low",
+      "location": {"lat": 28.7041, "lng": 77.1025, "name": "Rohini, Delhi"},
+      "affected_population": 3200,
+      "building_damage_percent": 20,
+      "area_km2": 2.0,
+      "timestamp": "2026-02-16T12:15:00Z",
+      "description": "4.5 magnitude tremor, minor cracks in residential buildings"
+    },
+    {
+      "id": "INC-013",
+      "type": "fire",
+      "severity": "high",
+      "location": {"lat": 13.0358, "lng": 80.2574, "name": "Mylapore, Chennai"},
+      "affected_population": 2800,
+      "building_damage_percent": 95,
+      "area_km2": 0.6,
+      "timestamp": "2026-02-16T14:30:00Z",
+      "description": "Heritage temple area fire, rapid spread in densely packed streets"
+    },
+    {
+      "id": "INC-014",
+      "type": "flood",
+      "severity": "low",
+      "location": {"lat": 22.4968, "lng": 88.3287, "name": "South Kolkata"},
+      "affected_population": 5500,
+      "building_damage_percent": 25,
+      "area_km2": 3.8,
+      "timestamp": "2026-02-16T15:00:00Z",
+      "description": "Waterlogging in low-lying residential areas after heavy rain"
+    },
+    {
+      "id": "INC-015",
+      "type": "cyclone",
+      "severity": "medium",
+      "location": {"lat": 15.4909, "lng": 73.8278, "name": "Panjim, Goa"},
+      "affected_population": 35000,
+      "building_damage_percent": 55,
+      "area_km2": 9.0,
+      "timestamp": "2026-02-16T10:45:00Z",
+      "description": "Category 2 cyclone, tourism areas and beaches severely affected"
+    },
+    {
+      "id": "INC-016",
+      "type": "fire",
+      "severity": "medium",
+      "location": {"lat": 19.0330, "lng": 72.8609, "name": "Colaba, Mumbai"},
+      "affected_population": 980,
+      "building_damage_percent": 65,
+      "area_km2": 0.3,
+      "timestamp": "2026-02-16T16:45:00Z",
+      "description": "Commercial building electrical fire, multiple offices affected"
+    },
+    {
+      "id": "INC-017",
+      "type": "earthquake",
+      "severity": "high",
+      "location": {"lat": 28.4595, "lng": 77.0266, "name": "Gurgaon, Haryana"},
+      "affected_population": 24000,
+      "building_damage_percent": 72,
+      "area_km2": 5.5,
+      "timestamp": "2026-02-16T11:48:00Z",
+      "description": "6.2 magnitude quake, several high-rise buildings evacuated"
+    },
+    {
+      "id": "INC-018",
+      "type": "flood",
+      "severity": "critical",
+      "location": {"lat": 13.0475, "lng": 80.1863, "name": "Velachery, Chennai"},
+      "affected_population": 48000,
+      "building_damage_percent": 70,
+      "area_km2": 11.0,
+      "timestamp": "2026-02-16T13:00:00Z",
+      "description": "Severe urban flooding, underground metro stations flooded"
+    },
+    {
+      "id": "INC-019",
+      "type": "fire",
+      "severity": "low",
+      "location": {"lat": 22.5958, "lng": 88.4097, "name": "Salt Lake, Kolkata"},
+      "affected_population": 620,
+      "building_damage_percent": 40,
+      "area_km2": 0.25,
+      "timestamp": "2026-02-16T17:00:00Z",
+      "description": "IT office server room fire, contained quickly"
+    },
+    {
+      "id": "INC-020",
+      "type": "cyclone",
+      "severity": "low",
+      "location": {"lat": 17.3850, "lng": 78.4867, "name": "Hyderabad Outskirts"},
+      "affected_population": 18000,
+      "building_damage_percent": 35,
+      "area_km2": 6.8,
+      "timestamp": "2026-02-16T11:00:00Z",
+      "description": "Tropical storm, moderate winds causing property damage"
+    },
+    {
+      "id": "INC-021",
+      "type": "flood",
+      "severity": "high",
+      "location": {"lat": 19.0896, "lng": 72.8656, "name": "Bandra, Mumbai"},
+      "affected_population": 31000,
+      "building_damage_percent": 58,
+      "area_km2": 7.8,
+      "timestamp": "2026-02-16T12:45:00Z",
+      "description": "Coastal flooding exacerbated by high tide, slum areas worst hit"
+    },
+    {
+      "id": "INC-022",
+      "type": "earthquake",
+      "severity": "medium",
+      "location": {"lat": 28.6304, "lng": 77.2177, "name": "Karol Bagh, Delhi"},
+      "affected_population": 11000,
+      "building_damage_percent": 48,
+      "area_km2": 3.5,
+      "timestamp": "2026-02-16T12:00:00Z",
+      "description": "5.6 magnitude quake, market area buildings showing cracks"
+    },
+    {
+      "id": "INC-023",
+      "type": "fire",
+      "severity": "critical",
+      "location": {"lat": 13.0080, "lng": 80.2225, "name": "Guindy Industrial, Chennai"},
+      "affected_population": 4500,
+      "building_damage_percent": 100,
+      "area_km2": 1.2,
+      "timestamp": "2026-02-16T14:00:00Z",
+      "description": "Chemical factory fire with toxic fumes, mass evacuation underway"
+    },
+    {
+      "id": "INC-024",
+      "type": "flood",
+      "severity": "medium",
+      "location": {"lat": 22.6345, "lng": 88.4107, "name": "New Town, Kolkata"},
+      "affected_population": 16000,
+      "building_damage_percent": 42,
+      "area_km2": 5.2,
+      "timestamp": "2026-02-16T14:30:00Z",
+      "description": "Wetland flooding affecting newly developed areas"
+    },
+    {
+      "id": "INC-025",
+      "type": "cyclone",
+      "severity": "critical",
+      "location": {"lat": 20.2961, "lng": 85.8245, "name": "Bhubaneswar Coastal"},
+      "affected_population": 78000,
+      "building_damage_percent": 82,
+      "area_km2": 14.5,
+      "timestamp": "2026-02-16T09:00:00Z",
+      "description": "Super cyclone, complete devastation in coastal villages"
+    },
+    {
+      "id": "INC-026",
+      "type": "fire",
+      "severity": "medium",
+      "location": {"lat": 12.9698, "lng": 77.7500, "name": "HSR Layout, Bangalore"},
+      "affected_population": 1450,
+      "building_damage_percent": 60,
+      "area_km2": 0.5,
+      "timestamp": "2026-02-16T15:45:00Z",
+      "description": "Apartment complex fire, residents evacuated safely"
+    },
+    {
+      "id": "INC-027",
+      "type": "earthquake",
+      "severity": "low",
+      "location": {"lat": 19.9975, "lng": 73.7898, "name": "Nashik, Maharashtra"},
+      "affected_population": 4200,
+      "building_damage_percent": 22,
+      "area_km2": 2.5,
+      "timestamp": "2026-02-16T12:30:00Z",
+      "description": "4.2 magnitude tremor, minimal structural damage reported"
+    },
+    {
+      "id": "INC-028",
+      "type": "flood",
+      "severity": "high",
+      "location": {"lat": 28.5244, "lng": 77.1855, "name": "Vasant Kunj, Delhi"},
+      "affected_population": 27000,
+      "building_damage_percent": 52,
+      "area_km2": 6.5,
+      "timestamp": "2026-02-16T13:30:00Z",
+      "description": "Yamuna river breach, residential colonies inundated"
+    },
+    {
+      "id": "INC-029",
+      "type": "fire",
+      "severity": "low",
+      "location": {"lat": 13.1062, "lng": 80.0956, "name": "Tambaram, Chennai"},
+      "affected_population": 780,
+      "building_damage_percent": 45,
+      "area_km2": 0.3,
+      "timestamp": "2026-02-16T16:30:00Z",
+      "description": "Retail shop fire, controlled before spreading"
+    },
+    {
+      "id": "INC-030",
+      "type": "cyclone",
+      "severity": "medium",
+      "location": {"lat": 11.0168, "lng": 76.9558, "name": "Coimbatore Rural"},
+      "affected_population": 29000,
+      "building_damage_percent": 48,
+      "area_km2": 8.2,
+      "timestamp": "2026-02-16T10:30:00Z",
+      "description": "Category 2 cyclone affecting agricultural areas"
+    },
+    {
+      "id": "INC-031",
+      "type": "flood",
+      "severity": "low",
+      "location": {"lat": 19.1334, "lng": 72.9133, "name": "Powai, Mumbai"},
+      "affected_population": 7200,
+      "building_damage_percent": 30,
+      "area_km2": 4.0,
+      "timestamp": "2026-02-16T14:45:00Z",
+      "description": "Lake overflow causing minor road flooding"
+    },
+    {
+      "id": "INC-032",
+      "type": "earthquake",
+      "severity": "critical",
+      "location": {"lat": 23.0225, "lng": 72.5714, "name": "Ahmedabad, Gujarat"},
+      "affected_population": 42000,
+      "building_damage_percent": 88,
+      "area_km2": 9.5,
+      "timestamp": "2026-02-16T11:30:00Z",
+      "description": "7.1 magnitude earthquake, widespread destruction in old city"
+    },
+    {
+      "id": "INC-033",
+      "type": "fire",
+      "severity": "high",
+      "location": {"lat": 22.5697, "lng": 88.3951, "name": "Dum Dum, Kolkata"},
+      "affected_population": 3100,
+      "building_damage_percent": 85,
+      "area_km2": 0.7,
+      "timestamp": "2026-02-16T15:15:00Z",
+      "description": "Fireworks factory explosion and fire"
+    },
+    {
+      "id": "INC-034",
+      "type": "flood",
+      "severity": "medium",
+      "location": {"lat": 13.0189, "lng": 77.5970, "name": "Koramangala, Bangalore"},
+      "affected_population": 14000,
+      "building_damage_percent": 38,
+      "area_km2": 4.8,
+      "timestamp": "2026-02-16T14:15:00Z",
+      "description": "Stormwater drain overflow flooding tech parks"
+    },
+    {
+      "id": "INC-035",
+      "type": "cyclone",
+      "severity": "high",
+      "location": {"lat": 16.5062, "lng": 80.6480, "name": "Vijayawada Coastal"},
+      "affected_population": 64000,
+      "building_damage_percent": 71,
+      "area_km2": 13.2,
+      "timestamp": "2026-02-16T09:45:00Z",
+      "description": "Category 3 cyclone, Krishna river delta severely impacted"
+    },
+    {
+      "id": "INC-036",
+      "type": "fire",
+      "severity": "medium",
+      "location": {"lat": 28.7196, "lng": 77.0369, "name": "Pitampura, Delhi"},
+      "affected_population": 1680,
+      "building_damage_percent": 68,
+      "area_km2": 0.45,
+      "timestamp": "2026-02-16T16:00:00Z",
+      "description": "Furniture market fire, dense smoke affecting nearby areas"
+    },
+    {
+      "id": "INC-037",
+      "type": "earthquake",
+      "severity": "high",
+      "location": {"lat": 26.9124, "lng": 75.7873, "name": "Jaipur, Rajasthan"},
+      "affected_population": 32000,
+      "building_damage_percent": 74,
+      "area_km2": 7.0,
+      "timestamp": "2026-02-16T11:55:00Z",
+      "description": "6.5 magnitude quake, heritage structures at risk"
+    },
+    {
+      "id": "INC-038",
+      "type": "flood",
+      "severity": "critical",
+      "location": {"lat": 19.0144, "lng": 73.0479, "name": "Kalyan, Mumbai"},
+      "affected_population": 52000,
+      "building_damage_percent": 68,
+      "area_km2": 10.5,
+      "timestamp": "2026-02-16T12:20:00Z",
+      "description": "Dam breach, massive flooding in downstream areas"
+    },
+    {
+      "id": "INC-039",
+      "type": "fire",
+      "severity": "low",
+      "location": {"lat": 13.0524, "lng": 80.2511, "name": "Nungambakkam, Chennai"},
+      "affected_population": 520,
+      "building_damage_percent": 35,
+      "area_km2": 0.2,
+      "timestamp": "2026-02-16T17:15:00Z",
+      "description": "Hospital laundry room fire, evacuated successfully"
+    },
+    {
+      "id": "INC-040",
+      "type": "cyclone",
+      "severity": "medium",
+      "location": {"lat": 8.5241, "lng": 76.9366, "name": "Thiruvananthapuram Coast"},
+      "affected_population": 38000,
+      "building_damage_percent": 50,
+      "area_km2": 9.8,
+      "timestamp": "2026-02-16T10:15:00Z",
+      "description": "Category 2 cyclone, fishing villages heavily damaged"
+    },
+    {
+      "id": "INC-041",
+      "type": "flood",
+      "severity": "medium",
+      "location": {"lat": 22.5076, "lng": 88.3248, "name": "Behala, Kolkata"},
+      "affected_population": 19000,
+      "building_damage_percent": 44,
+      "area_km2": 6.0,
+      "timestamp": "2026-02-16T14:00:00Z",
+      "description": "Canal overflow flooding residential neighborhoods"
+    },
+    {
+      "id": "INC-042",
+      "type": "earthquake",
+      "severity": "medium",
+      "location": {"lat": 18.5204, "lng": 73.8567, "name": "Pune, Maharashtra"},
+      "affected_population": 15000,
+      "building_damage_percent": 51,
+      "area_km2": 4.5,
+      "timestamp": "2026-02-16T12:10:00Z",
+      "description": "5.8 magnitude earthquake, IT hubs and educational institutions affected"
+    },
+    {
+      "id": "INC-043",
+      "type": "fire",
+      "severity": "high",
+      "location": {"lat": 28.6358, "lng": 77.2245, "name": "Chandni Chowk, Delhi"},
+      "affected_population": 4200,
+      "building_damage_percent": 92,
+      "area_km2": 0.9,
+      "timestamp": "2026-02-16T15:00:00Z",
+      "description": "Old Delhi market fire, narrow lanes hampering firefighting"
+    },
+    {
+      "id": "INC-044",
+      "type": "flood",
+      "severity": "low",
+      "location": {"lat": 12.9141, "lng": 77.6212, "name": "Marathahalli, Bangalore"},
+      "affected_population": 6800,
+      "building_damage_percent": 28,
+      "area_km2": 3.5,
+      "timestamp": "2026-02-16T15:30:00Z",
+      "description": "Seasonal flooding affecting outer ring road area"
+    },
+    {
+      "id": "INC-045",
+      "type": "cyclone",
+      "severity": "low",
+      "location": {"lat": 21.1702, "lng": 72.8311, "name": "Surat Coastal"},
+      "affected_population": 21000,
+      "building_damage_percent": 38,
+      "area_km2": 7.2,
+      "timestamp": "2026-02-16T11:15:00Z",
+      "description": "Tropical depression, moderate coastal damage"
+    },
+    {
+      "id": "INC-046",
+      "type": "fire",
+      "severity": "medium",
+      "location": {"lat": 13.0628, "lng": 80.2410, "name": "Egmore, Chennai"},
+      "affected_population": 1920,
+      "building_damage_percent": 72,
+      "area_km2": 0.55,
+      "timestamp": "2026-02-16T16:15:00Z",
+      "description": "Railway station vicinity fire, passenger safety prioritized"
+    },
+    {
+      "id": "INC-047",
+      "type": "earthquake",
+      "severity": "low",
+      "location": {"lat": 30.7333, "lng": 76.7794, "name": "Chandigarh"},
+      "affected_population": 5600,
+      "building_damage_percent": 24,
+      "area_km2": 2.8,
+      "timestamp": "2026-02-16T12:25:00Z",
+      "description": "4.8 magnitude tremor, minor panic but limited damage"
+    },
+    {
+      "id": "INC-048",
+      "type": "flood",
+      "severity": "high",
+      "location": {"lat": 19.0760, "lng": 72.8777, "name": "Kurla, Mumbai"},
+      "affected_population": 36000,
+      "building_damage_percent": 62,
+      "area_km2": 8.8,
+      "timestamp": "2026-02-16T13:15:00Z",
+      "description": "Railway tracks submerged, major transport disruption"
+    },
+    {
+      "id": "INC-049",
+      "type": "fire",
+      "severity": "low",
+      "location": {"lat": 22.5726, "lng": 88.3639, "name": "Esplanade, Kolkata"},
+      "affected_population": 890,
+      "building_damage_percent": 42,
+      "area_km2": 0.28,
+      "timestamp": "2026-02-16T17:30:00Z",
+      "description": "Metro station electrical short circuit, evacuated safely"
+    },
+    {
+      "id": "INC-050",
+      "type": "cyclone",
+      "severity": "critical",
+      "location": {"lat": 13.6288, "lng": 79.4192, "name": "Tirupati Rural"},
+      "affected_population": 85000,
+      "building_damage_percent": 79,
+      "area_km2": 16.0,
+      "timestamp": "2026-02-16T09:15:00Z",
+      "description": "Category 4 cyclone, pilgrimage town and surrounding villages devastated"
+    }
+  ],
+  "resources": [
+    {
+      "id": "AMB-001",
+      "type": "ambulance",
+      "location": {"lat": 19.0760, "lng": 72.8777, "name": "Dadar Hospital"},
+      "status": "available",
+      "capacity": 4
+    },
+    {
+      "id": "AMB-002",
+      "type": "ambulance",
+      "location": {"lat": 28.6139, "lng": 77.2090, "name": "AIIMS Delhi"},
+      "status": "available",
+      "capacity": 4
+    },
+    {
+      "id": "AMB-003",
+      "type": "ambulance",
+      "location": {"lat": 13.0827, "lng": 80.2707, "name": "Apollo Chennai"},
+      "status": "available",
+      "capacity": 4
+    },
+    {
+      "id": "AMB-004",
+      "type": "ambulance",
+      "location": {"lat": 22.5726, "lng": 88.3639, "name": "SSKM Hospital Kolkata"},
+      "status": "available",
+      "capacity": 4
+    },
+    {
+      "id": "AMB-005",
+      "type": "ambulance",
+      "location": {"lat": 12.9716, "lng": 77.5946, "name": "Manipal Bangalore"},
+      "status": "available",
+      "capacity": 4
+    },
+    {
+      "id": "AMB-006",
+      "type": "ambulance",
+      "location": {"lat": 19.1176, "lng": 72.9060, "name": "Andheri Medical Center"},
+      "status": "available",
+      "capacity": 4
+    },
+    {
+      "id": "AMB-007",
+      "type": "ambulance",
+      "location": {"lat": 28.5355, "lng": 77.3910, "name": "Fortis Noida"},
+      "status": "available",
+      "capacity": 4
+    },
+    {
+      "id": "AMB-008",
+      "type": "ambulance",
+      "location": {"lat": 13.0569, "lng": 80.2425, "name": "Adyar Cancer Institute"},
+      "status": "available",
+      "capacity": 4
+    },
+    {
+      "id": "AMB-009",
+      "type": "ambulance",
+      "location": {"lat": 22.5448, "lng": 88.3426, "name": "Park Street Clinic"},
+      "status": "available",
+      "capacity": 4
+    },
+    {
+      "id": "AMB-010",
+      "type": "ambulance",
+      "location": {"lat": 23.0225, "lng": 72.5714, "name": "Civil Hospital Ahmedabad"},
+      "status": "available",
+      "capacity": 4
+    },
+    {
+      "id": "AMB-011",
+      "type": "ambulance",
+      "location": {"lat": 19.0896, "lng": 72.8656, "name": "Lilavati Hospital Bandra"},
+      "status": "available",
+      "capacity": 4
+    },
+    {
+      "id": "AMB-012",
+      "type": "ambulance",
+      "location": {"lat": 18.5204, "lng": 73.8567, "name": "Sassoon Hospital Pune"},
+      "status": "available",
+      "capacity": 4
+    },
+    {
+      "id": "AMB-013",
+      "type": "ambulance",
+      "location": {"lat": 26.9124, "lng": 75.7873, "name": "SMS Hospital Jaipur"},
+      "status": "available",
+      "capacity": 4
+    },
+    {
+      "id": "AMB-014",
+      "type": "ambulance",
+      "location": {"lat": 17.3850, "lng": 78.4867, "name": "Gandhi Hospital Hyderabad"},
+      "status": "available",
+      "capacity": 4
+    },
+    {
+      "id": "AMB-015",
+      "type": "ambulance",
+      "location": {"lat": 30.7333, "lng": 76.7794, "name": "PGI Chandigarh"},
+      "status": "available",
+      "capacity": 4
+    },
+    {
+      "id": "RSC-001",
+      "type": "rescue_team",
+      "location": {"lat": 19.0760, "lng": 72.8777, "name": "NDRF Mumbai Base"},
+      "status": "available",
+      "capacity": 20
+    },
+    {
+      "id": "RSC-002",
+      "type": "rescue_team",
+      "location": {"lat": 28.6139, "lng": 77.2090, "name": "NDRF Delhi HQ"},
+      "status": "available",
+      "capacity": 20
+    },
+    {
+      "id": "RSC-003",
+      "type": "rescue_team",
+      "location": {"lat": 13.0827, "lng": 80.2707, "name": "NDRF Chennai Battalion"},
+      "status": "available",
+      "capacity": 20
+    },
+    {
+      "id": "RSC-004",
+      "type": "rescue_team",
+      "location": {"lat": 22.5726, "lng": 88.3639, "name": "NDRF Kolkata Base"},
+      "status": "available",
+      "capacity": 20
+    },
+    {
+      "id": "RSC-005",
+      "type": "rescue_team",
+      "location": {"lat": 23.0225, "lng": 72.5714, "name": "NDRF Ahmedabad"},
+      "status": "available",
+      "capacity": 20
+    },
+    {
+      "id": "RSC-006",
+      "type": "rescue_team",
+      "location": {"lat": 20.2961, "lng": 85.8245, "name": "NDRF Bhubaneswar"},
+      "status": "available",
+      "capacity": 20
+    },
+    {
+      "id": "RSC-007",
+      "type": "rescue_team",
+      "location": {"lat": 12.9716, "lng": 77.5946, "name": "NDRF Bangalore"},
+      "status": "available",
+      "capacity": 20
+    },
+    {
+      "id": "RSC-008",
+      "type": "rescue_team",
+      "location": {"lat": 18.5204, "lng": 73.8567, "name": "NDRF Pune"},
+      "status": "available",
+      "capacity": 20
+    },
+    {
+      "id": "RSC-009",
+      "type": "rescue_team",
+      "location": {"lat": 26.9124, "lng": 75.7873, "name": "SDRF Jaipur"},
+      "status": "available",
+      "capacity": 20
+    },
+    {
+      "id": "RSC-010",
+      "type": "rescue_team",
+      "location": {"lat": 17.3850, "lng": 78.4867, "name": "SDRF Hyderabad"},
+      "status": "available",
+      "capacity": 20
+    },
+    {
+      "id": "MED-001",
+      "type": "medical_depot",
+      "location": {"lat": 19.0760, "lng": 72.8777, "name": "Mumbai Central Medical Depot"},
+      "status": "available",
+      "capacity": 200
+    },
+    {
+      "id": "MED-002",
+      "type": "medical_depot",
+      "location": {"lat": 28.6139, "lng": 77.2090, "name": "Delhi Medical Supplies Hub"},
+      "status": "available",
+      "capacity": 200
+    },
+    {
+      "id": "MED-003",
+      "type": "medical_depot",
+      "location": {"lat": 13.0827, "lng": 80.2707, "name": "Chennai Medical Warehouse"},
+      "status": "available",
+      "capacity": 200
+    },
+    {
+      "id": "MED-004",
+      "type": "medical_depot",
+      "location": {"lat": 22.5726, "lng": 88.3639, "name": "Kolkata Medical Stockpile"},
+      "status": "available",
+      "capacity": 200
+    },
+    {
+      "id": "MED-005",
+      "type": "medical_depot",
+      "location": {"lat": 12.9716, "lng": 77.5946, "name": "Bangalore Emergency Medical Cache"},
+      "status": "available",
+      "capacity": 200
+    }
+  ]
+}
