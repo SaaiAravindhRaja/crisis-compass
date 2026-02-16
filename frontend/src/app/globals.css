@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 12%;
+    --foreground: 210 17% 95%;
+    --card: 215 25% 18%;
+    --card-foreground: 210 17% 95%;
+    --popover: 215 25% 18%;
+    --popover-foreground: 210 17% 95%;
+    --primary: 210 24% 16%;
+    --primary-foreground: 210 17% 95%;
+    --secondary: 215 25% 18%;
+    --secondary-foreground: 210 17% 95%;
+    --muted: 215 16% 47%;
+    --muted-foreground: 215 16% 65%;
+    --accent: 6 78% 57%;
+    --accent-foreground: 210 17% 95%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 17% 95%;
+    --border: 215 20% 35%;
+    --input: 215 20% 35%;
+    --ring: 6 78% 57%;
+    --radius: 0.25rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-[#1B2838] text-[#F1F5F9] font-sans;
+    font-family: 'DM Sans', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+  }
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Pulse animation for critical incidents */
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.7);
+  }
+  50% {
+    opacity: 0.7;
+    box-shadow: 0 0 0 10px rgba(220, 38, 38, 0);
+  }
+}
+
+.pulse-critical {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Live indicator */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.live-indicator {
+  animation: blink 1.5s ease-in-out infinite;
+}
+
+/* Leaflet map dark theme overrides */
+.leaflet-container {
+  background: #1B2838;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #2D3748;
+  color: #F1F5F9;
+  box-shadow: 0 3px 14px rgba(0,0,0,0.4);
+}
+
+.leaflet-popup-content {
+  font-family: 'DM Sans', sans-serif;
+}
+
+.leaflet-control-attribution {
+  background: rgba(45, 55, 72, 0.7);
+  color: #94A3B8;
+}
+
+/* Count-up animation */
+@keyframes countUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.count-up {
+  animation: countUp 0.5s ease-out;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1B2838;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
