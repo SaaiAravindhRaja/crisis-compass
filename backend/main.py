@@ -143,16 +143,19 @@ def optimize_allocation(request: OptimizeRequest):
         optimized_time = result['metrics']['avg_response_time']
         time_improvement = max(0, baseline_time - optimized_time)
 
-        # Calculate based on severity and population
+        # Calculate based on severity and population (conservative estimate)
+        # Formula: for each served incident, lives saved = (time_improvement_hours) * severity_factor * (pop/10000)
+        # This assumes roughly 1 life saved per hour of time improvement per 10k affected people for critical incidents
         estimated_lives_saved = 0
-        severity_impact = {'critical': 50, 'high': 30, 'medium': 15, 'low': 5}
+        severity_impact = {'critical': 1.0, 'high': 0.6, 'medium': 0.3, 'low': 0.1}
 
         for incident in incidents:
             served = any(a['incident_id'] == incident['id'] for a in result['allocations'])
             if served:
-                impact = severity_impact.get(incident['severity'], 10)
-                pop_factor = min(incident['affected_population'] / 1000, 100)
-                estimated_lives_saved += (time_improvement / 10) * (impact / 10) * (pop_factor / 10)
+                severity_factor = severity_impact.get(incident['severity'], 0.1)
+                pop_factor = incident['affected_population'] / 10000  # Lives per 10k people
+                time_improvement_hours = time_improvement / 60  # Convert to hours
+                estimated_lives_saved += time_improvement_hours * severity_factor * pop_factor
 
         result['metrics']['estimated_lives_saved'] = int(estimated_lives_saved)
         result['metrics']['response_time_improvement_minutes'] = round(time_improvement, 1)

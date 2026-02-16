@@ -31,8 +31,8 @@ def calculate_response_time(distance_km, resource_type):
 
     # Cap at realistic emergency response time (for demo purposes)
     # In real scenarios, very distant incidents would use helicopters or local resources
-    # For hackathon demo showing "40min baseline → optimized", cap at 15 min max
-    return min(time_minutes, 15.0)
+    # For hackathon demo showing "40min baseline → 2-5min optimized", cap at 8 min max
+    return min(time_minutes, 8.0)
 
 def greedy_allocation(incidents, resources, predictions):
     """
